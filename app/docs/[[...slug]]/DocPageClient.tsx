@@ -6,6 +6,7 @@ import { DocsLayout } from '@/components/docs/DocsLayout'
 import { DownloadGate } from '@/components/docs/DownloadModal'
 import { ADRS } from '@/lib/adrs'
 import { NAV_ITEMS } from '@/lib/docs-nav'
+import { CORE_RELEASE, CORE_VERSION } from '@/lib/ada-products'
 
 // ─── Client sub-components ────────────────────────────────────────────────────
 
@@ -3080,12 +3081,30 @@ function DocExecutionContract() {
 }
 
 function DocStatus() {
-  return <div className="page-section"><div className="breadcrumb">AI Engineering OS <span>›</span> État produit</div><div className="page-header"><h1>État réel du socle bi-moteur</h1><p>Release v7.7.0 du 14 septembre 2026. Cette page distingue les capacités démontrées des chantiers encore ouverts.</p></div>
-    <h2>Validé</h2><div className="callout callout-success"><span className="callout-icon">✓</span><div className="callout-body"><strong>Exécution réelle sur les deux abonnements</strong><p>Adaptateurs Claude Code et Codex validés individuellement, contrats communs, sélection de modèles, événements terminaux, identité et mémoire projet.</p></div></div>
-    <ul><li>2 417 tests coordinateur et hooks sur 87 suites, sans échec.</li><li>458 tests API validés lors de la campagne complète.</li><li>Essais réels sur abonnement réussis : Claude Code et Codex, y compris via le terminal unifié.</li><li>Bail d’écriture intégré aux phases et sessions protégées.</li></ul>
-    <h2>En cours d’industrialisation</h2><table className="doc-table"><thead><tr><th>Capacité</th><th>État</th></tr></thead><tbody><tr><td>Pipeline métier complet avec bascule de moteur</td><td>Preuve end-to-end à produire</td></tr><tr><td>Routage par spécialités et poids</td><td>Socle livré, mesure à poursuivre</td></tr><tr><td>File persistante et reprise automatique</td><td>Refus sûr disponible, reprise absente</td></tr><tr><td>Runner de revue croisée</td><td>Mandats et décisions présents, exécution absente</td></tr><tr><td>Mode API et budget</td><td>Refus explicite</td></tr></tbody></table>
-    <div className="callout callout-warn"><span className="callout-icon">!</span><div className="callout-body"><strong>Interprétation</strong><p>ADA possède un socle crédible d’AI Engineering OS. La plateforme complète demeure une trajectoire produit ; les éléments ci-dessus ne doivent pas être présentés comme déjà opérationnels.</p></div></div>
-  </div>
+  return (
+    <div className="page-section">
+      <div className="page-header">
+        <h1>État des offres ADA</h1>
+        <p>ADA Core est disponible en préversion publique. ADA SaaS est l’offre commerciale de ByARMS.</p>
+      </div>
+      <h2>ADA Core</h2>
+      <p>
+        La <a href={CORE_RELEASE}>préversion {CORE_VERSION}</a> fournit le coordinateur historique et une CLI autonome.
+        La recette hors ligne vérifie l’annulation, la reprise à partir d’un reçu et l’arrêt quand le résultat d’une tentative est incertain.
+        Les pipelines du catalogue ont été exercés en simulation.
+      </p>
+      <p><Link href="/#essai">Lancer l’essai de cinq minutes</Link></p>
+      <h2>ADA SaaS</h2>
+      <p>
+        La recette d’intégration a validé un pipeline de revue et une conversation depuis Remote jusqu’au poste
+        avec Codex réel, puis la lecture de la réponse synchronisée via l’API SaaS.
+        Contactez ByARMS pour connaître les modalités d’accès, les offres et les quotas applicables.
+      </p>
+      <p><Link href="/#saas">Voir les capacités d’ADA SaaS</Link></p>
+      <h2>Documentation historique</h2>
+      <p>Les notes de version ADA v7.x décrivent la distribution historique et ses commandes. Pour la CLI du cœur open source actuel, utilisez le guide de la préversion.</p>
+    </div>
+  )
 }
 
 function DocGeneric({ slug }: { slug: string }) {
