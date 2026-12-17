@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowDown, ArrowUpRight, Code2, Layers3, Terminal } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Terminal } from 'lucide-react'
 import { Footer } from '@/components/landing/Footer'
 import { BYARMS, CORE_ARCHIVE, CORE_DOCS, CORE_RELEASE, CORE_REPO, CORE_VERSION, coreFeatures, saasFeatures } from '@/lib/ada-products'
 import styles from './products.module.css'
@@ -32,7 +32,7 @@ export default function LandingPage() {
       <header className={styles.header}>
         <div className={styles.shell}>
           <Link href="/" className={styles.brand}>
-            <Image src="/ada-logo.png" alt="" width={36} height={36} priority />
+            <Image src="/byarms-logo.png" alt="" width={48} height={32} priority />
             <span>ADA <small>par ByARMS</small></span>
           </Link>
           <nav aria-label="Navigation principale">
@@ -46,12 +46,20 @@ export default function LandingPage() {
       <main>
         <section className={styles.hero}>
           <div className={styles.shell}>
-            <h1>L’orchestration IA,<br /><em>du terminal à l’équipe.</em></h1>
-            <p>Planifiez, exécutez et reprenez vos tâches de développement avec ADA Core. Retrouvez le même moteur dans ADA SaaS, l’espace de travail commercial de ByARMS.</p>
-            <div className={styles.choices}>
-              <a href="#essai"><Code2 size={22} aria-hidden /><span><strong>Essayer ADA Core</strong><small>Open source · Apache-2.0</small></span><ArrowDown size={18} aria-hidden /></a>
-              <a href="#saas"><Layers3 size={22} aria-hidden /><span><strong>Découvrir ADA SaaS</strong><small>Offre payante · Code propriétaire</small></span><ArrowDown size={18} aria-hidden /></a>
+            <div className={styles.intro}>
+              <h1>ADA<span>AI Engineering OS</span></h1>
+              <p>Du premier diff à la revue de code, gardez la main sur chaque étape. ADA réunit les moteurs IA, la mémoire du projet et les décisions de votre équipe dans un même environnement de développement.</p>
+              <div className={styles.choices}>
+                <a href="#essai">Essayer le Core <ArrowRight size={16} /></a>
+                <a href="#saas">Découvrir ADA SaaS <ArrowRight size={16} /></a>
+              </div>
             </div>
+            <figure className={styles.diagram}>
+              <figcaption>Architecture du système</figcaption>
+              <div className={styles.clients}><a href="#core">Terminal CLI</a><a href="#saas">ADA SaaS</a></div>
+              <div className={styles.engine}><Image src="/byarms-logo.png" width={66} height={44} alt="" /><strong>ADA Core</strong></div>
+              <div className={styles.layers}><span>Pipelines</span><span>Mémoire</span><span>Fournisseurs</span></div>
+            </figure>
           </div>
         </section>
 

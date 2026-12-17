@@ -42,7 +42,7 @@ export function Topbar({ onMenuClick }: { onMenuClick?: () => void }) {
         </div>
         <div className="topbar-logo">
           <div className="logo-circle">
-            <Image src="/ada-logo.png" alt="ADA" fill style={{ objectFit: 'cover', objectPosition: 'center' }} priority />
+            <Image src="/byarms-logo.png" alt="ADA" fill style={{ objectFit: 'contain', objectPosition: 'center' }} priority />
           </div>
           <span className="logo-text">ADA</span>
         </div>

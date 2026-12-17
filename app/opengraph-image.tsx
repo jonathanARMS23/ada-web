@@ -16,14 +16,14 @@ export default function OpengraphImage() {
           flexDirection: 'column',
           justifyContent: 'center',
           padding: 96,
-          background: 'linear-gradient(135deg, #0a0a0f 0%, #151530 100%)',
-          color: '#ffffff',
+          background: '#f8fafc',
+          color: '#12161c',
         }}
       >
         <div style={{ fontSize: 160, fontWeight: 800, letterSpacing: -4 }}>ADA</div>
-        <div style={{ fontSize: 48, marginTop: 16, color: '#c7c7e0' }}>Core open source · SaaS pour les équipes</div>
-        <div style={{ fontSize: 30, marginTop: 40, color: '#8d8db0' }}>
-          Orchestration IA par ByARMS
+        <div style={{ fontSize: 48, marginTop: 16, color: '#1779e1' }}>AI Engineering OS</div>
+        <div style={{ fontSize: 30, marginTop: 40, color: '#515965' }}>
+          ByARMS · Core open source et SaaS pour les équipes
         </div>
       </div>
     ),

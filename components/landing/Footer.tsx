@@ -8,7 +8,7 @@ export function Footer() {
       <div className="foot-inner">
         <div className="foot-brand">
           <div style={{ width: 44, height: 44, position: 'relative', overflow: 'hidden', borderRadius: 10, flexShrink: 0 }}>
-            <Image src="/ada-logo.png" alt="ADA" fill style={{ objectFit: 'cover', objectPosition: 'center' }} />
+            <Image src="/byarms-logo.png" alt="ADA" fill style={{ objectFit: 'contain', objectPosition: 'center' }} />
           </div>
           <div>
             <span style={{ fontWeight: 600, color: 'var(--text-s)' }}>ADA · AI Engineering OS</span>
@@ -28,7 +28,7 @@ export function Footer() {
         <a href="https://byarms.com" className="byarms-badge" target="_blank" rel="noreferrer">
           <span className="byarms-label">Powered by</span>
           <div style={{ width: 36, height: 36, position: 'relative', overflow: 'hidden', borderRadius: 6, flexShrink: 0 }}>
-            <Image src="/byarms-logo.png" alt="ByARMS" fill style={{ objectFit: 'cover', objectPosition: 'center' }} />
+            <Image src="/byarms-logo.png" alt="ByARMS" fill style={{ objectFit: 'contain', objectPosition: 'center' }} />
           </div>
           <span className="byarms-name">ByARMS</span>
         </a>

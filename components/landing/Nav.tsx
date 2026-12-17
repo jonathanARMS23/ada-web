@@ -16,7 +16,7 @@ export function Nav() {
     <nav className={`ada-nav${scrolled ? ' scrolled' : ''}`} id="nav">
       <Link href="/" className="nav-logo">
         <div className="logo-mark">
-          <Image src="/ada-logo.png" alt="ADA" fill style={{ objectFit: 'cover', objectPosition: 'center' }} priority />
+          <Image src="/byarms-logo.png" alt="ADA" fill style={{ objectFit: 'contain', objectPosition: 'center' }} priority />
         </div>
         <span className="logo-name">ADA</span>
         <span className="v-badge">AI ENGINEERING OS</span>
